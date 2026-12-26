@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Справочник организаций Минска — каталог компаний Беларуси | Spravochnik.by</title>
+    <meta name="description" content="Spravochnik.by — актуальный справочник организаций Минска и Беларуси. Адреса, телефоны, режим работы, отзывы о компаниях. Найдите нужную организацию за 1 минуту!">
+    <meta name="keywords" content="справочник организаций, каталог компаний Минск, адреса организаций, телефоны компаний, справочник предприятий Беларусь, поиск организаций">
+    <meta name="robots" content="index, follow">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f4f6f8; color: #333; line-height: 1.6; }
+        header { background: linear-gradient(135deg, #0056b3, #0077cc); color: white; padding: 40px 20px; text-align: center; }
+        header h1 { font-size: 36px; margin-bottom: 10px; }
+        header p { font-size: 18px; opacity: 0.9; }
+        .search-box { max-width: 600px; margin: 30px auto 0; display: flex; }
+        .search-box input { flex: 1; padding: 14px; border: none; border-radius: 4px 0 0 4px; font-size: 16px; }
+        .search-box button { padding: 14px 24px; background: #ff6600; color: white; border: none; border-radius: 0 4px 4px 0; cursor: pointer; font-size: 16px; font-weight: bold; }
+        .container { max-width: 900px; margin: 0 auto; padding: 30px 20px; }
+        section { background: white; padding: 25px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        h2 { color: #0056b3; margin-bottom: 15px; border-left: 4px solid #ff6600; padding-left: 12px; }
+        h3 { color: #333; margin: 15px 0 8px; }
+        .categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .category { background: #f9f9f9; padding: 15px; border-radius: 6px; text-align: center; border: 1px solid #eee; }
+        .category a { color: #0056b3; text-decoration: none; font-weight: bold; }
+        .category img { width: 60px; height: 60px; margin-bottom: 8px; }
+        .cta-form { background: #fff8f0; border: 2px solid #ff6600; }
+        .cta-form input, .cta-form textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        .cta-form button { background: #ff6600; color: white; border: none; padding: 12px 24px; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: bold; }
+        .social-share { margin-top: 20px; }
+        .social-share button { background: #0056b3; color: white; border: none; padding: 8px 14px; margin-right: 8px; border-radius: 4px; cursor: pointer; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Справочник организаций Минска и Беларуси</h1>
+    <p>Найдите любую компанию за 1 минуту — адреса, телефоны, отзывы</p>
+    <form class="search-box" action="/search/" method="GET">
+        <input type="text" name="q" placeholder="Введите название организации или вид деятельности">
+        <button type="submit">Найти</button>
+    </form>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>О справочнике Spravochnik.by</h2>
+        <p>
+            <strong>Spravochnik.by</strong> — это современный <em>справочник организаций</em> Минска и всей Беларуси. 
+            В нашем <strong>каталоге компаний</strong> собраны актуальные данные о более чем 50 000 предприятий: 
+            адреса, номера телефонов, режим работы, официальные сайты и отзывы клиентов.
+        </p>
+        <p>
+            Мы помогаем жителям и гостям Беларуси быстро находить нужные <em>организации</em> — от небольших 
+            кафе и магазинов до крупных промышленных предприятий. Наш <strong>поиск компаний</strong> работает 
+            по названию, виду деятельности, району города и метро.
+        </p>
+    </section>
+
+    <section>
+        <h2>Популярные категории организаций</h2>
+        <div class="categories">
+            <div class="category">
+                <img src="i (1).webp" alt="Иконка категории Общепит — кафе и рестораны Минска">
+                <h3><a href="/rubrics/food/">Общепит</a></h3>
+                <p>Кафе, рестораны, столовые</p>
+            </div>
+            <div class="category">
+                <img src="i.webp" alt="Иконка категории Автосервисы — СТО и АЗС Беларуси">
+                <h3><a href="/rubrics/auto/">Автосервисы</a></h3>
+                <p>СТО, шиномонтаж, АЗС</p>
+            </div>
+            <div class="category">
+                <img src="i (2).webp" alt="Иконка категории Медицина — поликлиники и аптеки">
+                <h3><a href="/rubrics/medicine/">Медицина</a></h3>
+                <p>Поликлиники, аптеки, стоматологии</p>
+            </div>
+            <div class="category">
+                <img src="i (3).webp" alt="Иконка категории IT-компании — разработка и связь">
+                <h3><a href="/rubrics/it/">IT и связь</a></h3>
+                <p>Разработка, интернет, мобильная связь</p>
+            </div>
+            <div class="category">
+                <img src="i (4).webp" alt="Иконка категории Образование — школы и курсы">
+                <h3><a href="/rubrics/education/">Образование</a></h3>
+                <p>Школы, курсы, университеты</p>
+            </div>
+            <div class="category">
+                <img src="i (5).webp" alt="Иконка категории Магазины — торговые центры Минска">
+                <h3><a href="/rubrics/shop/">Магазины</a></h3>
+                <p>ТЦ, супермаркеты, рынки</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Преимущества нашего каталога компаний</h2>
+        
+        <h3>Актуальная информация об организациях</h3>
+        <p>
+            Данные в <strong>справочнике предприятий</strong> обновляются ежедневно. Мы проверяем адреса, 
+            телефоны и режим работы каждой <em>компании</em>, чтобы вы получали только достоверную информацию.
+        </p>
+
+        <h3>Удобный поиск организаций</h3>
+        <p>
+            Наш <strong>поиск компаний</strong> позволяет найти нужную <em>организацию</strong> по названию, 
+            рубрике, району Минска или станции метро. Фильтры помогают сузить результаты до нескольких 
+            подходящих вариантов.
+        </p>
+
+        <h3>Отзывы клиентов о компаниях</h3>
+        <p>
+            Перед визитом в любую <em>организацию</em> вы можете прочитать отзывы других посетителей. 
+            Это помогает сделать правильный выбор и избежать неприятных сюрпризов.
+        </p>
+    </section>
+
+    <section class="cta-form">
+        <h2>Добавьте свою организацию в справочник бесплатно</h2>
+        <p>Владелец компании? Разместите данные о вашей организации в нашем каталоге — это бесплатно и привлечёт новых клиентов.</p>
+        <form action="/add-company/" method="POST">
+            <input type="text" name="company" placeholder="Название организации" required>
+            <input type="text" name="address" placeholder="Адрес компании" required>
+            <input type="tel" name="phone" placeholder="Телефон" required>
+            <textarea name="description" rows="3" placeholder="Краткое описание деятельности"></textarea>
+            <button type="submit">Добавить организацию</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Поделитесь справочником с друзьями</h2>
+        <p>Если наш каталог компаний оказался вам полезен, расскажите о нём в социальных сетях:</p>
+        <div class="social-share">
+            <button onclick="window.open('https://vk.com/share.php?url=https://spravochnik.by')">ВКонтакте</button>
+            <button onclick="window.open('https://t.me/share/url?url=https://spravochnik.by')">Telegram</button>
+            <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=https://spravochnik.by')">Facebook</button>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Spravochnik.by — справочник организаций Минска и Беларуси</p>
+</footer>
+
+</body>
+</html>
