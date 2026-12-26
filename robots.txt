@@ -1,0 +1,33 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /register/
+Disallow: /user/
+Disallow: /search/
+Disallow: /add-company/
+Disallow: /compare/
+Disallow: */sort=
+Disallow: */filter=
+Disallow: */printmode=
+Sitemap: https://spravochnik.by/sitemap.xml
+
+User-agent: Yandex
+Disallow: /admin/
+Disallow: /login/
+Disallow: /user/
+Disallow: /search/
+Disallow: */sort=
+Disallow: */filter=
+Allow: *.css
+Allow: *.js
+Host: spravochnik.by
+
+User-agent: Googlebot
+Disallow: /admin/
+Disallow: /login/
+Disallow: /user/
+Disallow: /search/
+Disallow: */sort=
+Disallow: */filter=
+Allow: *.css
+Allow: *.js
